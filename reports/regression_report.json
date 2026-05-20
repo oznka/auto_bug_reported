@@ -1,0 +1,43 @@
+[
+  {
+    "step": "inventory",
+    "changed": true,
+    "severity": "major",
+    "changes": [
+      "Sauce Labs Backpack product image changed from a black backpack to a dog (pug) image",
+      "Sauce Labs Backpack price changed from $29.99 to $52.66",
+      "Sauce Labs Bike Light price changed from $9.99 to $46.72",
+      "Sauce Labs Bolt T-Shirt price changed from $15.99 to $13.37",
+      "Sauce Labs Fleece Jacket price changed from $49.99 to $65.71",
+      "Sauce Labs Onesie price changed from $7.99 to $47.75",
+      "Test.allTheThings() T-Shirt (Red) price changed from $15.99 to $47.38",
+      "Shopping cart icon position shifted down slightly in the header area"
+    ],
+    "baseline": "screenshots\\baseline\\inventory.png",
+    "current": "screenshots\\current\\inventory.png"
+  },
+  {
+    "step": "product_detail",
+    "changed": true,
+    "severity": "minor",
+    "changes": [
+      "Shopping cart icon has moved from the top-right corner (aligned with header) to a lower position, appearing to be shifted down and to the left",
+      "The cart icon in the baseline is positioned at approximately x=1236, while in the current screenshot it appears at approximately x=1050"
+    ],
+    "baseline": "screenshots\\baseline\\product_detail.png",
+    "current": "screenshots\\current\\product_detail.png"
+  },
+  {
+    "step": "cart",
+    "changed": true,
+    "severity": "major",
+    "changes": [
+      "Checkout button has moved from bottom right of cart area to top right header area",
+      "Checkout button in header area appears as a sticky/fixed element at the top of the page",
+      "Shopping cart icon has moved from top right header position to a lower position (below the new Checkout button location)",
+      "The bottom Checkout button that was next to \"Continue Shopping\" is now missing"
+    ],
+    "baseline": "screenshots\\baseline\\cart.png",
+    "current": "screenshots\\current\\cart.png"
+  }
+]

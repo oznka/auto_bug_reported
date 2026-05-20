@@ -1,0 +1,20 @@
+[
+  {
+    "step": "inventory",
+    "dry_run": false,
+    "issue_number": 1,
+    "url": "https://github.com/oznka/auto_bug_reported/issues/1"
+  },
+  {
+    "step": "product_detail",
+    "dry_run": false,
+    "issue_number": 2,
+    "url": "https://github.com/oznka/auto_bug_reported/issues/2"
+  },
+  {
+    "step": "cart",
+    "dry_run": false,
+    "issue_number": 3,
+    "url": "https://github.com/oznka/auto_bug_reported/issues/3"
+  }
+]
